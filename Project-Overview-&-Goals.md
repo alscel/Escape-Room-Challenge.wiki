@@ -19,21 +19,21 @@ Players who enjoy 3D room escape games are the main beneficiaries. They can expe
 # What does the successful final project look like?
 The successful project will implement the following versions and features.
 * Core Gameplay
-* * Has three fully functional horror-themed escape room scenarios, each containing at least three physics-based puzzles.
-* * Uses Chaos Physics for seamless player interaction with movable objects, including grabbing and dropping.
-* * Includes an inventory system with 3 item slots, accessible via a toggle button, allowing players to place and retrieve items.
-* * Includes a time-reversal mechanism, allowing for the reversal of room or object states.
-* * Uses a timer and a clean UI to provide players with an immersive experience.
+  * Has three fully functional horror-themed escape room scenarios, each containing at least three physics-based puzzles.
+  * Uses Chaos Physics for seamless player interaction with movable objects, including grabbing and dropping.
+  * Includes an inventory system with 3 item slots, accessible via a toggle button, allowing players to place and retrieve items.
+  * Includes a time-reversal mechanism, allowing for the reversal of room or object states.
+  * Uses a timer and a clean UI to provide players with an immersive experience.
 * Multiplayer Gaming and Network Synchronization
-* * Supports cooperative gameplay for multiple players.
-* * Provides a consistent experience for all players, regardless of the quality of their console or monitor.
-* * Uses resimulation technology to achieve smooth physics synchronization and prevent excessive lag.
-* * Employs an object interaction handshake mechanism to prevent interference between the actions of different players, such as grabbing the same item.
+  * Supports cooperative gameplay for multiple players.
+  * Provides a consistent experience for all players, regardless of the quality of their console or monitor.
+  * Uses resimulation technology to achieve smooth physics synchronization and prevent excessive lag.
+  * Employs an object interaction handshake mechanism to prevent interference between the actions of different players, such as grabbing the same item.
 * Player Customization
-* * Offers a colorblind mode for puzzle elements and adjustable subtitle font sizes for visually impaired players.
-* * Provides toggleable options such as grab controls for players with motor impairments.
-* * Includes audio cues such as visual sound indicators for auditory prompts.
+  * Offers a colorblind mode for puzzle elements and adjustable subtitle font sizes for visually impaired players.
+  * Provides toggleable options such as grab controls for players with motor impairments.
+  * Includes audio cues such as visual sound indicators for auditory prompts.
 * Test Results
-* * Conducts multiplayer synchronization tests under simulated network latency.
-* * Ensures that object states are correctly restored through time-reversal integrity tests, without disrupting puzzle logic.
-* * Ensures there are no critical errors or deadlocks in the game flow.
+  * Conducts multiplayer synchronization tests under simulated network latency.
+  * Ensures that object states are correctly restored through time-reversal integrity tests, without disrupting puzzle logic.
+  * Ensures there are no critical errors or deadlocks in the game flow.
