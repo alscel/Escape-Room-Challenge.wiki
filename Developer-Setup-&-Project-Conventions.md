@@ -1,11 +1,13 @@
 # How to Get the Code
-TBD
+* Clone the repository
 
 # How to Set It Up
-TBD
+* Install [Unreal Engine](https://www.unrealengine.com/en-US/download)
+* Follow this [video](https://youtu.be/n3x1fErlmYA?si=yATomI6V5rrKfJNY) to link the repository to Unreal Engine
 
 # How to Run It
-TBD
+* Start Unreal Engine and open the project
 
 # Where Things Live in the Repo
-TBD
+* The Unreal Engine game exists in the folder: UE-Game/EscapeRoomChallenge
+* Other documents are located at the top of the repository
