@@ -10,4 +10,5 @@
 
 # Where Things Live in the Repo
 * The Unreal Engine game exists in the folder: UE-Game/EscapeRoomChallenge
+* The UEGitPlugin implements file locking for the project
 * Other documents are located at the top of the repository
