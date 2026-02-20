@@ -1,4 +1,4 @@
-## Standard
+## General
 
 ## Unreal Engine 
 * **EventGraphs:** Node graph made up of functions and events to perform gameplay actions.
