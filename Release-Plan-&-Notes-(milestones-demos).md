@@ -35,7 +35,7 @@
 **How to Try It**
 * Start the game
 * The countdown is in the upper right corner
-* Press "E" in front of an interactable object (the object displays an "E icon")
+* Press "E" in front of an interactable object (the object displays an "E" icon)
 * If the object is only interactable it will print a string
 * If the object is readable, a text window will fill the screen
 
