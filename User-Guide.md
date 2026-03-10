@@ -28,4 +28,25 @@ Readable objects will appear the same as an interactable object (“E” icon ab
 
 <img width="1000" height="530" alt="Interact" src="https://github.com/user-attachments/assets/535534a3-e053-4c21-9461-d3202cebae5e" />
 
+### Player Controls
+* **S -** Move backward
+* **W -** Move forward
+* **D -** Move right
+* **A -** Move left
+* **Mouse -** Look around
+* **E -** Interact
+* **Spacebar -** Jump
+* **Esc -** Exit
 
+### Troubleshooting
+**Interacting In-game**
+
+* If the “E” key is not working in game, ensure that you are close enough to the interactive object. A readable “E” icon should appear when in proximity. If this persists, restart the game and ensure that all game contents are downloaded.
+
+**Unreal Engine Loading Time**
+* Due to the contents of the game being quite large the first launch may cause the game to load slowly. This is normal, wait a few minutes for the project to fully load, if Unreal Engine does not load after an extended amount of time restart the project or ensure that the game engine is properly installed.
+
+**Main Menu**
+* If the main menu does not load when the game starts, click “LV_Main_Menu” under the UI folder in the content drawer. This will start up the main menu and connect to the MainMap for the game.
+
+* **Tip:** To reduce any potential errors when starting the game, refer to the “System Requirements” section and ensure that your machine meets the minimum requirements to operate Unreal Engine. This will ensure that all game contents run and render correctly.
