@@ -25,6 +25,6 @@ For interactable objects that will perform an action, an alert will pop up on th
 
 Readable objects will appear the same as an interactable object (“E” icon above it), however once interacted with, the read window will display and pressing E again will close the window.
 
-        <img width="1000" height="530" alt="Interact" src="https://github.com/user-attachments/assets/535534a3-e053-4c21-9461-d3202cebae5e" />
+<img width="1000" height="530" alt="Interact" src="https://github.com/user-attachments/assets/535534a3-e053-4c21-9461-d3202cebae5e" />
 
 
