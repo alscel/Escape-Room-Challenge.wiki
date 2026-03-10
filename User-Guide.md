@@ -17,6 +17,7 @@
 * Room 2 doors will unlock and swing open after 3 seconds of gameplay time
 
 **Interact**
+
 Interactable objects from a distance will display a white ring to notify the player that an interaction is nearby. This ring appears when the player is within range of the outer sphere (invisible to the player). When the player gets closer to the object, an “E” icon will appear and the player can now press “E” on the keyboard to interact with the object.
 
 If pressing “E” fails the first time, make sure the line tracing line actually hits the object. If the line tracing line misses the object, the interaction will not go through.
